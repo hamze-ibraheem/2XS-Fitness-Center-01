@@ -1,0 +1,6 @@
+{
+  "name": "2XS Fitness Center",
+  "description": "Authentic, high-energy Miami lifters' gym with flexible day passes, premium iron, and a tight-knit bilingual community.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
