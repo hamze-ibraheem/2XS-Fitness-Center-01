@@ -83,6 +83,16 @@ export default function App() {
 
         {/* Global Footer */}
         <Footer langData={activeTranslations.footer} />
+
+        {/* Floating action button */}
+        <a
+          href="https://auroraadv.co/?tab=wizard"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="fixed bottom-6 right-6 z-50 flex items-center justify-center w-[120px] h-[120px] rounded-full bg-gym-red hover:bg-[#c00014] text-white font-condensed font-black text-center leading-tight shadow-[0_8px_30px_rgba(229,0,26,0.5)] hover:scale-105 transition-all p-3 border-2 border-white/20 uppercase tracking-widest text-sm"
+        >
+          Get this website for only $999
+        </a>
       </div>
     </div>
   );
